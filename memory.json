@@ -1,0 +1,1 @@
+{"type": "AssistantAgentState", "version": "1.0.0", "llm_context": {"messages": [{"content": "My favorite color is blue. Note this down as it will be used by other agent", "source": "user", "type": "UserMessage"}, {"content": "OK.  Favorite color: Blue.\n\nTERMINATE\n", "thought": null, "source": "Helper", "type": "AssistantMessage"}]}}
